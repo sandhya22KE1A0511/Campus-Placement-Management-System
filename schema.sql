@@ -57,7 +57,7 @@ CREATE TABLE IF NOT EXISTS job_applications (
     INDEX idx_application_status (application_status)
 ) ENGINE=InnoDB;
 
--- Optional verification queries
+
 SHOW TABLES;
 SELECT * FROM students;
 SELECT * FROM student_semester_marks;
